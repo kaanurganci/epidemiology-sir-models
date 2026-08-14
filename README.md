@@ -7,8 +7,7 @@ its stochastic counterpart. The code looks at how public-health interventions
 randomness that governs whether a handful of early cases fizzles out or grows
 into a major epidemic.
 
-Originally written as a university computational-maths project; cleaned up here
-into self-contained scripts.
+Originally written as a Univerisity of Warwick maths by computer project.
 
 ---
 
